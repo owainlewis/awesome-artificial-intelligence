@@ -102,6 +102,7 @@ For a guided starting point, get the [free AI Engineer starter pack](https://aie
 - [LlamaIndex](https://docs.llamaindex.ai/): Data ingestion, indexing, retrieval, and agent workflows.
 - [Haystack](https://docs.haystack.deepset.ai/): Modular pipelines for retrieval and generative AI applications.
 - [Docling](https://github.com/docling-project/docling): Document parsing and conversion for AI applications.
+- [Present of AI](https://presentofai.com/mcp): Open CC BY 4.0 dataset of 5,200+ dated, source-linked AI industry events from 1,360+ publishers paired with a free read-only MCP endpoint.
 
 ### Evals and reliability
 
