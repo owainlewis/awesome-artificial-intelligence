@@ -115,6 +115,7 @@ For a guided starting point, get the [free AI Engineer starter pack](https://aie
 - [Langfuse](https://langfuse.com/docs): Tracing, evaluation, prompt management, and metrics for LLM applications.
 - [vLLM](https://docs.vllm.ai/): An inference and serving engine for language models.
 - [LiteLLM](https://docs.litellm.ai/): A model gateway and unified interface for multiple model providers.
+- [AI Cloud Status Monitor MCP](https://github.com/theluckystrike/ai-cloud-status-monitor-mcp): Open-source Model Context Protocol server for live operational status, component health, and incident feeds across OpenAI, Anthropic, and AI cloud providers.
 
 ## Agentic software engineering
 
