@@ -81,6 +81,7 @@ For a guided starting point, get the [free AI Engineer starter pack](https://aie
 
 - [Model Context Protocol](https://modelcontextprotocol.io/specification/2026-07-28): The open specification for connecting AI applications to external tools, data sources, prompts, and interactive apps.
 - [Agent2Agent Protocol](https://a2a-protocol.org/latest/specification/): A vendor-neutral specification for agent discovery, task delegation, streaming, asynchronous updates, and cross-platform communication.
+- [MCPServers.sh](https://mcpservers.sh/): A curated directory of the best MCP servers, organized by category, auth type, and client compatibility.
 
 ### Agent frameworks
 
