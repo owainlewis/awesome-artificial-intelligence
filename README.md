@@ -34,6 +34,7 @@ For a guided starting point, get the [free AI Engineer starter pack](https://aie
 - [Deep Learning: Foundations and Concepts](https://www.bishopbook.com/): A probability-grounded treatment by Christopher and Hugh Bishop.
 - [Understanding Deep Learning](https://udlbook.github.io/udlbook/): Theory, intuition, and practical notebooks by Simon Prince.
 - [Speech and Language Processing](https://web.stanford.edu/~jurafsky/slp3/): The continuously updated NLP reference by Dan Jurafsky and James Martin.
+- [The AI Engineer's Field Guide](https://ai-purplemaple.com/learn/en/books/ai-engineering/): Free 10-chapter online guide covering LLM APIs, RAG, tool-calling agents, MCP, evaluation, and deployment with runnable Google Colab notebooks.
 
 ### Courses
 
