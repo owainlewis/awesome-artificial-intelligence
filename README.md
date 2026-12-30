@@ -67,6 +67,7 @@ For a guided starting point, get the [free AI Engineer starter pack](https://aie
 
 - [Building Effective Agents](https://www.anthropic.com/engineering/building-effective-agents): Anthropic's practical patterns and tradeoffs for agentic systems.
 - [A Practical Guide to Building Agents](https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf): OpenAI's guide to models, tools, instructions, orchestration, and guardrails.
+- [Control Tool Access in AISIX](https://docs.api7.ai/ai-gateway/mcp-gateway/tool-access-control): A worked example of scoping MCP tools to a caller key and verifying which tools the caller can discover and invoke.
 - [Awesome DeepSeek Agent](https://github.com/deepseek-ai/awesome-deepseek-agent): DeepSeek's official setup guides for integrating its models with coding agents including Claude Code, Codex, Cline, OpenCode, and Pi.
 
 ### LLM application engineering
