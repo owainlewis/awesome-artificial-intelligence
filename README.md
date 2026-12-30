@@ -139,6 +139,7 @@ For a worked implementation, watch [Build Your Own Coding Agent Like Pi](https:/
 ### Agent skills and workflows
 
 - [Blueprint](https://github.com/owainlewis/blueprint/tree/main/skills): An open-source set of focused agent skills for designing, implementing, testing, reviewing, and shipping software changes.
+- [LogBrew Agent Skills](https://github.com/LogBrewCo/observability): MIT-licensed agent skills and a hosted MCP server for investigating production errors, logs, distributed traces, releases, and product analytics.
 
 ### Software factories and agent orchestration
 
