@@ -75,6 +75,7 @@ For a guided starting point, get the [free AI Engineer starter pack](https://aie
 - [Anthropic Prompt Engineering](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview): Techniques for defining success criteria, testing prompts, and improving model behaviour.
 - [Effective Context Engineering for AI Agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents): How to select, structure, and manage the context available to long-running agents.
 - [12-Factor Agents](https://github.com/humanlayer/12-factor-agents): Practical principles for building controllable LLM applications around deterministic software.
+- [Veselo AI](https://github.com/KOLAYDER69/veselo-ai): Unified OpenAI/Anthropic API gateway (306+ live models), remote OAuth 2.1 MCP server, and open multi-language SDKs & cookbooks.
 - [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/): Risks and mitigations for developing and deploying generative AI applications.
 
 ### Protocols and interoperability
